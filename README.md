@@ -1,6 +1,6 @@
 # WhatsApp Chat Analyzer
 ## Live Demo
-Check out the live app here: [WhatsApp Chat Analyzer](https://your-streamlit-app-url.streamlit.app))
+https://whatsapchatanalyzer-erc3eqhceutmbyhz3qrvtg.streamlit.app/
 
 A Python-based data analysis and visualization web application built to extract insights from exported WhatsApp chat histories.
 
